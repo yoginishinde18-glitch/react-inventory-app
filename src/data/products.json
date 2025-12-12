@@ -1,0 +1,7 @@
+[
+  {"id":1,"name":"Basmati Rice 5kg","category":"rice","quantity":25,"price":420},
+  {"id":2,"name":"Toor Dal 1kg","category":"dal","quantity":8,"price":120},
+  {"id":3,"name":"Refined Oil 1L","category":"oil","quantity":3,"price":180},
+  {"id":4,"name":"Sugar 2kg","category":"groceries","quantity":18,"price":90},
+  {"id":5,"name":"Salt 1kg","category":"groceries","quantity":50,"price":30}
+]
